@@ -1,23 +1,24 @@
 {
   "name": "siteprobe",
   "version": "0.1.0",
-  "description": "Fetch-only website scanner: security, SEO and speed checks with scores and fix hints. Zero dependencies; runs on Node 20+, Cloudflare Workers, Deno and Bun.",
+  "description": "Security headers checker and website scanner with about 100 security, SEO and speed checks. Zero dependencies; runs on Node, Workers, Deno and Bun.",
   "keywords": [
-    "security",
+    "security headers checker",
+    "check security headers",
+    "csp checker",
+    "hsts checker",
+    "http security headers",
+    "website security scanner",
     "seo",
     "performance",
     "scanner",
     "audit",
-    "website",
-    "headers",
     "lighthouse-alternative",
-    "security-headers",
-    "page-speed",
     "cli",
     "fetch",
     "cloudflare-workers"
   ],
-  "homepage": "https://github.com/saimulft/siteprobe#readme",
+  "homepage": "https://oss.saimulislam.com/siteprobe/",
   "bugs": {
     "url": "https://github.com/saimulft/siteprobe/issues"
   },

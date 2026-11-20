@@ -1,10 +1,12 @@
 # siteprobe
 
-Scan a website for security, SEO and speed problems with nothing but `fetch`.
+A security headers checker and website scanner: scan a website for security, SEO and speed problems with nothing but `fetch`.
 
 [![npm version](https://img.shields.io/npm/v/siteprobe)](https://www.npmjs.com/package/siteprobe)
 [![license](https://img.shields.io/npm/l/siteprobe)](https://www.npmjs.com/package/siteprobe)
 [![node version](https://img.shields.io/node/v/siteprobe)](https://www.npmjs.com/package/siteprobe)
+
+Guide, examples and FAQ: https://oss.saimulislam.com/siteprobe/
 
 siteprobe powers the free security scanner at https://developerlook.com/security-scanner.
 
