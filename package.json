@@ -1,0 +1,71 @@
+{
+  "name": "siteprobe",
+  "version": "0.1.0",
+  "description": "Fetch-only website scanner: security, SEO and speed checks with scores and fix hints. Zero dependencies; runs on Node 20+, Cloudflare Workers, Deno and Bun.",
+  "keywords": [
+    "security",
+    "seo",
+    "performance",
+    "scanner",
+    "audit",
+    "website",
+    "headers",
+    "lighthouse-alternative",
+    "security-headers",
+    "page-speed",
+    "cli",
+    "fetch",
+    "cloudflare-workers"
+  ],
+  "homepage": "https://github.com/saimulft/siteprobe#readme",
+  "bugs": {
+    "url": "https://github.com/saimulft/siteprobe/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saimulft/siteprobe.git"
+  },
+  "license": "MIT",
+  "author": "Saimul Islam (https://github.com/saimulft)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "siteprobe": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "lint": "eslint . && npm run lint:names",
+    "lint:names": "ls-lint",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "prepublishOnly": "npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@ls-lint/ls-lint": "^2.3.2",
+    "@types/node": "^20.19.43",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.73.0"
+  }
+}

@@ -1,0 +1,11 @@
+# Changelog
+
+## 0.1.0
+
+Initial release.
+
+- Security, SEO and speed scans from one `fetch`-only library with no dependencies, for Node 20+, Cloudflare Workers, Deno and Bun.
+- Each scan returns a 0 to 100 score, a letter grade, findings with severity, evidence and a fix hint, and the checks that passed.
+- `scanSecurity`, `scanSeo`, `scanSpeed` and `scan`, with options for `userAgent`, `timeoutMs`, an injectable `fetch`, `active`, `ownHost`, `allowPrivateHosts` and `maxBodyBytes` (5 MiB read cap).
+- `siteprobe` command line tool with `--only`, `--json`, `--fail-on`, `--no-active` and `--timeout`, and exit codes for CI.
+- `active: false` / `--no-active` limits the scan to ordinary GET requests.
