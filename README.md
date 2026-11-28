@@ -1,16 +1,45 @@
-# siteprobe
+<h1 align="center">siteprobe</h1>
 
-A security headers checker and website scanner: scan a website for security, SEO and speed problems with nothing but `fetch`.
+<p align="center">
+  A security headers checker and website scanner: scan a website for security, SEO and speed problems with nothing but <code>fetch</code>.
+</p>
 
-[![npm version](https://img.shields.io/npm/v/siteprobe)](https://www.npmjs.com/package/siteprobe)
-[![license](https://img.shields.io/npm/l/siteprobe)](https://www.npmjs.com/package/siteprobe)
-[![node version](https://img.shields.io/node/v/siteprobe)](https://www.npmjs.com/package/siteprobe)
+<p align="center">
+  <a href="https://www.npmjs.com/package/siteprobe"><img alt="npm version" src="https://img.shields.io/npm/v/siteprobe" /></a>
+  <a href="https://www.npmjs.com/package/siteprobe"><img alt="license" src="https://img.shields.io/npm/l/siteprobe" /></a>
+  <a href="https://www.npmjs.com/package/siteprobe"><img alt="node version" src="https://img.shields.io/node/v/siteprobe" /></a>
+</p>
 
-Guide, examples and FAQ: https://oss.saimulislam.com/siteprobe/
+<p align="center">
+  <a href="https://oss.saimulislam.com/siteprobe/">Guide, examples and FAQ</a> ·
+  <a href="https://www.npmjs.com/package/siteprobe">npm</a> ·
+  <a href="https://github.com/saimulft/siteprobe">GitHub</a> ·
+  <a href="https://github.com/saimulft/siteprobe/blob/main/CHANGELOG.md">Changelog</a>
+</p>
+
+<p align="center">
+  <a href="https://oss.saimulislam.com/siteprobe/">
+  <img alt="siteprobe run on example.com in a terminal: security 64 out of 100 grade D, SEO 40 grade F, speed 95 grade A, then each finding with its severity and the fix" src="https://oss.saimulislam.com/shots/siteprobe/scan.webp" width="880" />
+  </a>
+</p>
+
+<p align="center">
+  <b>One command, three reports.</b> Security headers and cookies, the SEO basics and page speed, each scored, with a fix hint for every finding. The output fades out here; the real run prints all of it.
+</p>
 
 siteprobe powers the free security scanner at https://developerlook.com/security-scanner.
 
 It fetches a page and the few files around it (robots.txt, sitemap.xml, security.txt, a sample of its CSS and JS), runs about a hundred checks, and returns a score, a grade and findings with evidence and a fix hint for each. It has no dependencies and no headless browser, so it runs anywhere `fetch` does: Node 20+, Cloudflare Workers, Deno and Bun. [Lighthouse](https://github.com/GoogleChrome/lighthouse) needs a headless Chrome and measures a rendered page; Mozilla's HTTP Observatory only looks at security headers. siteprobe reads the HTML and headers the server sends, and covers security, SEO and speed in one pass.
+
+## See it work
+
+### It runs a live scanner
+
+The free website scanner on developerlook.com runs on siteprobe.
+
+<img alt="The free security scanner on developerlook.com showing example.com with a score of 55 out of 100 and grade D" src="https://oss.saimulislam.com/shots/siteprobe/developerlook-scanner.webp" width="880" />
+
+More examples and the FAQ are on the [guide](https://oss.saimulislam.com/siteprobe/).
 
 ## Install
 

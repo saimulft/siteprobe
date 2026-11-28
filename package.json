@@ -1,6 +1,6 @@
 {
   "name": "siteprobe",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Security headers checker and website scanner with about 100 security, SEO and speed checks. Zero dependencies; runs on Node, Workers, Deno and Bun.",
   "keywords": [
     "security headers checker",
